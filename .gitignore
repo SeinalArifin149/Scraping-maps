@@ -1,0 +1,20 @@
+# Folder dependencies (Wajib banget di-ignore karena ukurannya raksasa!)
+node_modules/
+
+# File environment variables (Isinya password/API key, bahaya kalau bocor)
+.env
+.env.local
+
+# File log (Catatan error dari NPM, gak perlu di-upload)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Folder build / output (Biasanya hasil compile)
+dist/
+build/
+.next/
+
+# File sistem operasi (Biar rapi)
+.DS_Store
+Thumbs.db
